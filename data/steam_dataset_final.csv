@@ -1,480 +1,924 @@
 titulo,preco,sentimento,aprovacao_pct,total_reviews
-Mewgenics,88.99,Overwhelmingly Positive,96,741
-Counter-Strike 2,0.0,Very Positive,86,2480864
-PUBG: BATTLEGROUNDS,0.0,Mixed,66,441282
-HELLDIVERS™ 2,199.5,Very Positive,83,604188
-Black Myth: Wukong,229.99,Very Positive,93,67300
-ARC Raiders,171.8,Very Positive,87,163243
-Delta Force,0.0,Mixed,65,63189
-ROMEO IS A DEAD MAN,134.99,Positive,100,29
-Nioh 3,349.0,Very Positive,84,1831
-Dead by Daylight,69.99,Mostly Positive,79,247821
-Where Winds Meet,0.0,Very Positive,87,56617
-Apex Legends™,0.0,Mostly Positive,76,434909
-DEATH STRANDING DIRECTOR'S CUT,159.0,Very Positive,91,17390
-Rust,119.99,Very Positive,86,513110
-Wuthering Waves,0.0,Very Positive,90,21440
-Dota 2,0.0,Very Positive,88,821564
-YAPYAP,32.99,Very Positive,82,1103
-DOOM: The Dark Ages,349.9,Very Positive,85,15385
-Warframe,0.0,Very Positive,91,286355
-The Sims™ 4,0.0,Very Positive,87,100448
-METAL GEAR SOLID Δ: SNAKE EATER,314.9,Very Positive,85,6583
-TEKKEN 8,296.9,Mixed,58,24450
-Fallout 76,155.0,Mostly Positive,75,44072
-War Thunder,0.0,Mostly Positive,74,297197
-NBA 2K26,399.9,Mostly Positive,73,5784
-MENACE,79.99,Very Positive,88,2818
-Stellar Blade™,249.9,Overwhelmingly Positive,95,14721
-God of War Ragnarök,249.9,Very Positive,89,13641
-Mortal Kombat 1,199.99,Mostly Positive,72,15746
-Ghost of Tsushima DIRECTOR'S CUT,249.9,Very Positive,93,35321
-Bellwright,88.99,Very Positive,80,8180
-Yu-Gi-Oh! Master Duel,0.0,Mostly Positive,73,46883
-The Last of Us™ Part I,249.9,Very Positive,83,26402
-Hunt: Showdown 1896,87.99,Mostly Positive,76,92429
-Call of Duty®: Black Ops III,329.9,Very Positive,90,113578
-Marvel Rivals,0.0,Mostly Positive,78,264879
-Heartopia,0.0,Mixed,68,3640
-Overwatch® 2,0.0,Mostly Negative,35,138878
-Grand Theft Auto V Enhanced,149.9,Mostly Positive,77,50872
-Street Fighter™ 6,179.0,Very Positive,86,19050
-Marvel’s Spider-Man Remastered,249.9,Overwhelmingly Positive,96,51124
-Foxhole,57.99,Very Positive,83,26923
-EA SPORTS FC™ 26,203.4,Mixed,45,12317
-No Man's Sky,162.0,Very Positive,81,176786
-God of War,199.9,Overwhelmingly Positive,96,57342
-Baldur's Gate 3,199.99,Overwhelmingly Positive,96,433875
-Call of Duty®: Black Ops 7,349.9,Mostly Negative,35,1883
-DRAGON QUEST VII Reimagined,249.9,Very Positive,90,712
-Cairn,88.99,Very Positive,94,5019
-Split Fiction,199.0,Overwhelmingly Positive,96,20909
-Diablo® IV,229.9,Mostly Positive,73,16798
-DYNASTY WARRIORS: ORIGINS,349.0,Very Positive,91,3977
-Marvel's Spider-Man 2,249.9,Very Positive,81,13201
-The Last of Us™ Part II Remastered,199.9,Very Positive,91,11832
-TEKKEN 8 - Season 3 Pass,154.9,Positive,88,17
-Guild Wars 2®,0.0,Very Positive,88,16948
-Ready or Not,131.99,Mostly Positive,75,139705
-The Binding of Isaac: Rebirth,27.99,Overwhelmingly Positive,97,138964
-NARAKA: BLADEPOINT,0.0,Very Positive,81,23251
-Half Sword,73.99,Mixed,66,12122
-Sea of Thieves: 2025 Edition,179.0,Very Positive,89,143790
-Once Human,0.0,Mostly Positive,79,79041
-Horizon Forbidden West™ Complete Edition,249.9,Very Positive,88,10084
-HumanitZ,65.68,Mostly Positive,75,2924
-No Rest for the Wicked,116.99,Very Positive,86,22936
-STAR WARS Jedi: Survivor™,299.0,Mixed,68,46579
-UNCHARTED™: Legacy of Thieves Collection,199.9,Very Positive,89,8977
-Euro Truck Simulator 2,61.99,Overwhelmingly Positive,97,137125
-Conqueror's Blade,0.0,Mostly Positive,73,6439
-Call to Arms - Gates of Hell: Ostfront,101.99,Very Positive,85,11672
-R.E.P.O.,29.99,Overwhelmingly Positive,96,118863
-Nioh 2 – The Complete Edition,249.0,Very Positive,91,10218
-DayZ,169.0,Mostly Positive,73,173409
-SILENT HILL 2,349.9,Overwhelmingly Positive,95,21063
-ELDEN RING,274.5,Very Positive,94,421603
-Risk of Rain 2,59.99,Overwhelmingly Positive,95,157891
-METAL GEAR & METAL GEAR 2: Solid Snake,99.96,Very Positive,84,547
-WUCHANG: Fallen Feathers,199.0,Mostly Positive,71,4820
-Battlefield™ 6,299.0,Mostly Positive,70,132520
-Hogwarts Legacy,249.99,Very Positive,91,138698
-SILENT HILL f,349.9,Very Positive,82,7601
-ARC Raiders - The Bonecrown Set,85.92,Very Positive,90,131
-The Elder Scrolls® Online,61.5,Very Positive,81,72877
-Marvel’s Spider-Man: Miles Morales,199.9,Very Positive,93,19246
-Train Sim World® 6,134.99,Mostly Positive,78,959
-Tom Clancy's Rainbow Six® Siege X,0.0,Very Positive,82,752470
-Dying Light: The Beast,249.0,Very Positive,88,23710
-Squad,188.99,Very Positive,84,81520
-Black Desert,17.46,Mostly Positive,72,35159
-Age of Mythology: Retold,99.99,Very Positive,90,9463
-Clair Obscur: Expedition 33,199.0,Overwhelmingly Positive,96,93789
-Schedule I,59.99,Overwhelmingly Positive,98,177762
-Team Fortress 2,0.0,Very Positive,89,727290
-Quarantine Zone: The Last Check,59.99,Mostly Positive,79,3954
-Call of Duty®: Black Ops II,329.9,Very Positive,84,12156
-Farming Simulator 25,143.95,Very Positive,84,12316
-Days Gone,199.5,Very Positive,92,35213
-Lost Ark,0.0,Mixed,67,105001
-Terraria,32.99,Overwhelmingly Positive,97,581649
-RV There Yet?,26.49,Very Positive,90,25299
-Sid Meier's Civilization VII,349.9,Mixed,50,26280
-Wallpaper Engine,17.99,Overwhelmingly Positive,98,220084
-Arena Breakout: Infinite,0.0,Mostly Positive,78,20919
-Cyberpunk 2077,199.9,Very Positive,88,365482
-The First Descendant,0.0,Mixed,64,49799
-Car Service Together,59.99,Mostly Positive,79,859
-DOOM Eternal,149.0,Very Positive,91,119030
-ARK: Survival Ascended,220.0,Mixed,59,49935
-V Rising,101.99,Very Positive,89,53233
-FINAL FANTASY XIV Online,52.99,Very Positive,86,59493
-Stardew Valley,24.99,Overwhelmingly Positive,98,376509
-Borderlands 4,379.9,Mixed,63,39454
-BeamNG.drive,59.99,Overwhelmingly Positive,97,189343
-RimWorld,101.99,Overwhelmingly Positive,97,114395
-Call of Duty®: Modern Warfare®,329.9,Very Positive,81,8774
-PEAK,23.99,Overwhelmingly Positive,95,115804
-Cult of the Lamb,64.95,Overwhelmingly Positive,96,56389
-Dispatch,88.99,Overwhelmingly Positive,97,97028
-Limbus Company,0.0,Very Positive,92,39479
-MapleStory,0.0,Mixed,61,12738
-Path of Exile 2,79.8,Mostly Positive,75,88847
-EA SPORTS™ Madden NFL 26,179.4,Mixed,50,3735
-RPG Maker MZ,260.08,Very Positive,85,1755
-Ratchet & Clank: Rift Apart,249.9,Very Positive,89,6851
-DAVE THE DIVER,59.99,Overwhelmingly Positive,96,46959
-DRAGON BALL: Sparking! ZERO,282.5,Very Positive,87,28064
-Mortal Kombat 11,229.99,Very Positive,86,25121
-A Way Out,89.0,Very Positive,88,23784
-Fallout 4,59.99,Very Positive,80,178635
-Factorio,101.99,Overwhelmingly Positive,98,112940
-Sins of a Solar Empire II,147.99,Very Positive,84,4713
-Torchlight: Infinite,0.0,Mixed,62,7452
-Escape from Tarkov,115.0,Mixed,60,9046
-theHunter: Call of the Wild™,59.99,Very Positive,90,60360
-Magic: The Gathering Arena,0.0,Mixed,59,18628
-Microsoft Flight Simulator 2024,299.99,Mixed,52,10707
-Crusader Kings III,188.99,Very Positive,90,47474
-iRacing,32.99,Very Positive,82,2718
-Duet Night Abyss,0.0,Mixed,64,1059
-Sid Meier’s Civilization® VI,129.0,Very Positive,84,104770
-Cities: Skylines II,188.99,Mixed,54,31521
-Eternal Return,0.0,Very Positive,80,12698
-S.T.A.L.K.E.R. 2: Heart of Chornobyl,239.0,Mostly Positive,77,40776
-THE FINALS,0.0,Very Positive,80,146748
-Phasmophobia,59.99,Overwhelmingly Positive,96,346000
-Raft,36.99,Very Positive,93,126411
-Hearts of Iron IV,188.99,Very Positive,91,118392
-Foxhole - Supporters Edition,59.99,Very Positive,94,147
-Mortal Kombat X,89.99,Very Positive,80,11276
-Call of Duty®: Black Ops 7 - BlackCell (Season 02),164.9,Mixed,48,31
-ELDEN RING NIGHTREIGN,197.9,Very Positive,87,70647
-Palworld,88.99,Overwhelmingly Positive,95,148269
-Call of Duty®: Warzone™,0.0,Mostly Negative,29,20494
-Project Zomboid,59.99,Very Positive,94,143002
-Dying Light 2 Stay Human: Reloaded Edition,249.0,Mostly Positive,78,66880
-Kingdom Come: Deliverance II,299.0,Very Positive,93,58815
-"Warhammer 40,000: Space Marine 2",199.9,Very Positive,86,86383
-Sons Of The Forest,88.99,Very Positive,88,110798
-VRChat,0.0,Mostly Positive,71,170376
-Escape From Duckov,69.07,Very Positive,94,9610
-Forza Horizon 5,249.0,Very Positive,88,87961
-Granblue Fantasy Versus: Rising,179.9,Very Positive,88,3568
-Monster Hunter Wilds,279.0,Mixed,67,78654
-World of Sea Battle,0.0,Mostly Positive,73,1627
-Dying Light,99.0,Very Positive,94,94763
-Stellaris,152.99,Very Positive,86,74064
-Satisfactory,107.99,Overwhelmingly Positive,97,128227
-The Bazaar,59.99,Very Positive,80,4267
-Omelet You Cook,46.99,Overwhelmingly Positive,98,790
-Barony,59.99,Very Positive,91,7891
-Call of Duty®: Black Ops,219.9,Very Positive,90,14276
-Enshrouded,89.99,Very Positive,87,44448
-American Truck Simulator,61.99,Overwhelmingly Positive,97,89665
-Date Everything!,121.49,Very Positive,94,5228
-STAR WARS Jedi: Fallen Order™,199.0,Very Positive,88,80333
-Mount & Blade II: Bannerlord,199.99,Very Positive,87,95193
-The Quinfall,44.99,Mixed,54,1901
-Destiny 2,0.0,Mostly Positive,78,376183
-Geometry Dash,16.99,Very Positive,93,240315
-Avatar: Frontiers of Pandora™,149.99,Mostly Positive,76,6435
-STAR WARS™: The Old Republic™,0.0,Very Positive,90,50432
-Age of Empires II: Definitive Edition,89.99,Overwhelmingly Positive,95,58911
-Risk of Rain 2: Alloyed Collective,28.99,Overwhelmingly Positive,95,2680
-Blue Archive,0.0,Very Positive,93,8446
-Horizon Zero Dawn™ Complete Edition,249.5,Very Positive,89,51351
-Cult of the Lamb: Woolhaven,49.99,Very Positive,92,810
-Jurassic World Evolution 3,226.0,Very Positive,93,4686
-Mafia: The Old Country,289.9,Mostly Positive,71,8160
-StarRupture,70.39,Very Positive,82,4267
-Call of Duty®: WWII,329.9,Mixed,65,13569
-Umamusume: Pretty Derby,0.0,Very Positive,93,36466
-Guild Wars® Reforged,109.99,Very Positive,88,1918
-Call of Duty®: Black Ops Cold War,329.9,Very Positive,80,9821
-ARC Raiders - Upgrade to Deluxe Edition,85.92,Very Positive,87,469
-ARMORED CORE™ VI FIRES OF RUBICON™,257.9,Very Positive,93,39346
-Circle Empires 2,41.99,Positive,88,45
-Dead by Daylight: Stranger Things Chapter 2,41.99,Mixed,69,686
-Horizon Zero Dawn™ Remastered,249.5,Very Positive,84,2749
-Call of Duty®: Black Ops 6,339.0,Mixed,40,8656
-Total War: WARHAMMER III,299.0,Mixed,69,52484
-Dyson Sphere Program,49.37,Overwhelmingly Positive,96,23985
-The Binding of Isaac: Repentance,98.96,Very Positive,81,6432
-Monster Train 2,73.99,Overwhelmingly Positive,95,4526
-The Farmer Was Replaced,30.99,Overwhelmingly Positive,96,3267
-Sackboy™: A Big Adventure,249.9,Very Positive,82,1582
-Returnal™,249.9,Very Positive,81,4266
-ELDEN RING Shadow of the Erdtree,182.9,Very Positive,85,41044
-Waterpark Simulator,38.99,Overwhelmingly Positive,95,5850
-Berry Bury Berry,26.49,Overwhelmingly Positive,98,1788
-Call to Arms - Gates of Hell: Finest Hour,88.99,Mostly Positive,73,625
-MARVEL Cosmic Invasion,105.7,Very Positive,88,1501
-The Last Starship,59.99,Mostly Positive,77,975
-Blue Protocol: Star Resonance,0.0,Mixed,50,11268
-Grounded 2,149.0,Very Positive,85,9875
-Battlefield™ REDSEC,0.0,Mixed,43,9301
-eFootball™,0.0,Mixed,47,27069
-Cyberpunk 2077: Phantom Liberty,99.99,Very Positive,91,10219
-Need for Speed™ Heat,279.0,Very Positive,84,48817
-Red Dead Redemption 2,299.9,Very Positive,91,284457
-The Elder Scrolls V: Skyrim Special Edition,149.0,Very Positive,94,123521
-Arma Reforger,149.99,Mostly Positive,77,25517
-Call of Duty®: Infinite Warfare,329.9,Mixed,62,9197
-Nioh: Complete Edition,249.0,Very Positive,80,8605
-BioShock Infinite,89.99,Very Positive,91,46743
-Call of Duty®: Modern Warfare® 3 (2011),219.9,Very Positive,88,6800
-ICARUS,101.99,Mostly Positive,76,27212
-Resident Evil 4,169.0,Overwhelmingly Positive,96,56892
-Assetto Corsa,59.99,Very Positive,93,56817
-Throne and Liberty,0.0,Mixed,63,32118
-Tainted Grail: The Fall of Avalon,121.99,Very Positive,88,15189
-ARK: Survival Evolved,46.99,Very Positive,80,252236
-PIONER,88.99,Mostly Positive,76,799
-Darkest Dungeon® II,155.18,Mostly Positive,76,11205
-Disney Dreamlight Valley,147.45,Very Positive,91,14849
-World of Tanks Blitz,0.0,Mostly Positive,74,24012
-Gunfire Reborn,55.0,Overwhelmingly Positive,96,36102
-X4: Foundations,134.99,Mostly Positive,78,12651
-The Outlast Trials,107.99,Very Positive,94,35595
-GUILTY GEAR -STRIVE-,173.99,Very Positive,92,31410
-Fallout: New Vegas,39.0,Overwhelmingly Positive,96,163170
-Euro Truck Simulator 2 - Nordic Horizons,56.99,Very Positive,92,1074
-The Sims™ 3,79.0,Very Positive,86,20218
-Le Mans Ultimate,200.0,Mostly Positive,78,5117
-Hades II,88.99,Overwhelmingly Positive,96,60495
-Green Hell,17.98,Very Positive,85,24627
-Borderlands 3,119.9,Very Positive,81,59222
-XCOM® 2,99.9,Very Positive,85,43688
-SnowRunner,99.9,Very Positive,89,17291
-Rise of the Ronin,249.0,Mixed,68,2094
-Vampires: Bloodlord Rising,99.99,Mostly Positive,73,925
-ACE COMBAT™ 7: SKIES UNKNOWN,229.9,Very Positive,88,21570
-VEIN,59.99,Very Positive,90,5930
-MIMESIS,32.99,Very Positive,80,1405
-The Binding of Isaac: Afterbirth,21.99,Very Positive,92,3643
-World of Warships,0.0,Very Positive,80,47937
-Age of Empires IV: Anniversary Edition,99.99,Very Positive,86,27169
-NEEDY STREAMER OVERLOAD,30.99,Overwhelmingly Positive,95,15665
-Battle Teams 2,0.0,Mixed,54,778
-Space Engineers 2,88.99,Mostly Positive,75,2436
-Yakuza 3 Remastered,89.5,Very Positive,84,4881
-SMITE 2,0.0,Mixed,54,12686
-inZOI,149.9,Mostly Positive,78,12156
-MyVoiceZoo,10.49,Very Positive,94,939
-Hollow Knight: Silksong,59.99,Very Positive,93,134483
-"Warhammer 40,000: Darktide",149.95,Mostly Positive,74,70364
-The Binding of Isaac: Afterbirth+,69.97,Mixed,66,3079
-Call of Duty®: Modern Warfare® Remastered (2017),219.9,Mixed,41,6076
-ROMANCE OF THE THREE KINGDOMS 8 REMAKE,299.0,Mostly Positive,70,334
-Project: Gorgon,73.99,Very Positive,85,2839
-STAR WARS™ Battlefront™ II,159.0,Very Positive,87,48472
-EVERSPACE™ 2,139.99,Very Positive,87,6942
-Space Engineers,44.0,Very Positive,89,66882
-Metal Garden,20.49,Overwhelmingly Positive,97,1856
-Guild Wars 2® Heart of Thorns® and Path of Fire™ Expansions,150.67,Very Positive,81,295
-DOOM,61.5,Overwhelmingly Positive,95,82475
-R.I.P. - Reincarnation Insurance Program,56.23,Mostly Positive,73,1457
-EA SPORTS FC™ 25,203.4,Mixed,52,29202
-Anno 117: Pax Romana,299.99,Mixed,67,4352
-Factorio: Space Age,101.99,Very Positive,91,4086
-HITMAN World of Assassination,88.99,Very Positive,87,26278
-Granblue Fantasy: Relink,129.9,Very Positive,92,10936
-METAL GEAR SOLID 2: Sons of Liberty - Master Collection Version,99.96,Very Positive,88,1759
-Mount & Blade II: Bannerlord - War Sails,119.99,Mixed,56,2081
-Goblin Sushi,20.99,Very Positive,82,68
-JoJo's Bizarre Adventure: All-Star Battle R,202.5,Very Positive,88,4786
-Guild Wars 2® End of Dragons® Expansion,150.67,Mixed,69,102
-Balatro,44.99,Overwhelmingly Positive,98,96251
-Oh Deer,20.0,Very Positive,84,2000
-Mafia: Definitive Edition,229.9,Very Positive,86,27274
-Dune: Awakening,179.0,Mostly Positive,71,43469
-Alchemy Factory,54.99,Very Positive,90,1560
-Age of Wonders 4,188.99,Very Positive,83,10170
-Valheim,79.09,Very Positive,94,252055
-Tom Clancy’s The Division® 2,149.99,Mostly Positive,79,13438
-Train Simulator Classic,88.99,Mostly Positive,73,10519
-Among Us,14.99,Very Positive,92,368446
-Darkest Dungeon®,73.99,Very Positive,90,55349
-Russian Fishing 4,0.0,Mostly Positive,78,7032
-CODE VEIN II,304.5,Mixed,60,1793
-World of Tanks,0.0,Mostly Positive,74,23985
-Hellish Quart,59.99,Very Positive,88,4276
-Bloons TD 6,27.89,Overwhelmingly Positive,97,220341
-Chained Together,16.99,Very Positive,91,19150
-Airships: Conquer the Skies,73.99,Overwhelmingly Positive,96,4634
-Need for Speed™ Unbound,299.0,Mixed,63,19428
-Call of Duty®: Ghosts,329.9,Mixed,59,6263
-Vampire Survivors,12.99,Overwhelmingly Positive,98,125257
-F1® 25,249.0,Very Positive,87,7080
-It Takes Two,199.0,Overwhelmingly Positive,95,45012
-The Sims™ 4 Cottage Living Expansion Pack,179.0,Mostly Positive,71,291
-Fishing Planet,0.0,Very Positive,84,27217
-Castle Crashers®,24.99,Overwhelmingly Positive,97,44166
-FOR HONOR™,129.99,Mixed,69,55505
-Lethal Company,32.99,Overwhelmingly Positive,97,272244
-Garry's Mod,25.99,Overwhelmingly Positive,97,519127
-Summoners War,0.0,Mixed,66,3737
-RPG Maker MV,214.99,Very Positive,90,3604
-Touhou Danmaku Kagura Phantasia Lost,88.99,Very Positive,89,405
-Construction Simulator,99.99,Very Positive,80,3214
-Albion Online,0.0,Mostly Positive,74,26161
-Conan Exiles,99.49,Mostly Positive,79,37324
-Rabbit and Steel,46.99,Overwhelmingly Positive,97,6319
-Call of Duty®: Modern Warfare® 2 (2009),109.9,Very Positive,91,16479
-Escape the Backrooms,25.99,Very Positive,89,34971
-Small Spaces,41.99,Very Positive,89,830
-Skull and Bones,149.99,Mixed,68,1649
-Tabletop Simulator,59.99,Overwhelmingly Positive,96,30576
-ARK: Lost Colony Expansion Pass,169.64,Mostly Negative,38,823
-Space Warlord Baby Trading Simulator,59.99,Very Positive,91,241
-Guild Wars 2® Secrets of the Obscure™ Expansion,127.97,Mixed,48,137
-PGA TOUR 2K25,379.9,Mixed,69,2595
-World War Z,99.9,Very Positive,85,6549
-Bodycam,101.99,Mostly Positive,73,22107
-MY HERO ACADEMIA: All’s Justice,260.9,Mixed,66,450
-7 Days to Die,121.99,Very Positive,85,123044
-Guild Wars 2® Janthir Wilds™ Expansion,124.35,Mixed,54,86
-The Sims™ 2 Legacy Collection,129.0,Mixed,68,2502
-Cities: Skylines,115.99,Very Positive,93,98111
-Wo Long: Fallen Dynasty,199.0,Mostly Positive,71,3305
-Brawlhalla,0.0,Mostly Positive,79,171684
-MY HERO ULTRA RUMBLE,0.0,Mixed,66,11293
-Megabonk,32.99,Very Positive,94,52548
-Aimlabs,0.0,Very Positive,91,64611
-War Robots,0.0,Mixed,59,11918
-Mass Effect™ Legendary Edition,249.0,Very Positive,91,38922
-UMIGARI | ウミガリ,41.99,Mostly Positive,76,396
-Police Simulator: Patrol Officers,88.99,Mostly Positive,76,9905
-Supermarket Simulator,59.99,Very Positive,94,31733
-MineMogul,46.99,Overwhelmingly Positive,96,1926
-Solo Leveling: ARISE OVERDRIVE,149.9,Mostly Positive,75,2334
-WARRIORS: Abyss,124.0,Very Positive,86,1707
-LORT,46.99,Mostly Positive,78,1715
-Shadow of the Tomb Raider: Definitive Edition,166.49,Very Positive,84,22792
-Call to Arms - Gates of Hell: Liberation,88.99,Mostly Positive,72,1054
-The Last Spell,73.99,Very Positive,92,6113
-Europa Universalis V,230.99,Mostly Positive,76,11355
-The Isle,59.99,Mostly Positive,77,53672
-Yu-Gi-Oh! EARLY DAYS COLLECTION,199.95,Mostly Positive,77,341
-Don't Starve Together,27.99,Overwhelmingly Positive,95,80063
-Mafia II: Definitive Edition,169.99,Mostly Positive,75,8043
-WorldBox - God Simulator,59.99,Overwhelmingly Positive,96,26837
-Lords Mobile: Kingdom Wars,0.0,Mixed,61,1734
-Glyphica: Typing Survival,29.99,Very Positive,90,1787
-SurrounDead,38.49,Very Positive,91,13133
-Manor Lords,79.99,Very Positive,87,36828
-Hollow Knight,46.99,Overwhelmingly Positive,97,171279
-Deep Rock Galactic,57.99,Overwhelmingly Positive,97,167570
-Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition,159.0,Very Positive,91,19685
-The Forest,37.99,Overwhelmingly Positive,95,174419
-Titanfall® 2,89.0,Overwhelmingly Positive,95,91437
-Risk of Rain 2: Seekers of the Storm,28.99,Mixed,53,9683
-Infinity Nikki,0.0,Mixed,52,4741
-Left 4 Dead 2,32.99,Overwhelmingly Positive,97,223125
-Buckshot Roulette,9.99,Overwhelmingly Positive,96,32310
-Wandering Sword,73.99,Overwhelmingly Positive,95,2149
-Planet Zoo,100.0,Very Positive,91,41064
-Abiotic Factor,101.99,Overwhelmingly Positive,96,25065
-HELLCARD,69.99,Very Positive,88,1587
-Kings Call,0.0,Mixed,63,531
-Escape Simulator 2,50.0,Very Positive,92,1527
-Monster Train 2: Destiny of the Railforged,32.99,Very Positive,89,214
-ROMANCE OF THE THREE KINGDOMS XIV,199.9,Mixed,63,656
-EVE Online,0.0,Mostly Positive,72,22423
-Spyro™ Reignited Trilogy,219.9,Very Positive,92,8644
-DRAGON BALL FighterZ,232.5,Very Positive,91,25569
-The Roottrees are Dead,59.99,Overwhelmingly Positive,97,4136
-The Witcher 3: Wild Hunt,129.99,Overwhelmingly Positive,96,232381
-Jackal,46.99,Very Positive,90,207
-PowerWash Simulator 2,74.9,Very Positive,92,6078
-The Last Caretaker,97.99,Very Positive,84,5270
-EmoteLab,29.99,Overwhelmingly Positive,98,536
-Creature Kitchen,26.49,Very Positive,100,459
-Palia,0.0,Very Positive,88,23617
-Dawncaster | The RPG Cardventure,59.99,Very Positive,82,69
-Rise of the Tomb Raider™,124.99,Very Positive,92,30307
-RimWorld - Odyssey,73.99,Very Positive,92,1910
-INAZUMA ELEVEN: Victory Road,374.9,Very Positive,93,1851
-Poppy Playtime,0.0,Very Positive,86,47199
-DiRT Rally 2.0,47.49,Very Positive,89,18127
-Stronghold Crusader: Definitive Edition,59.99,Very Positive,90,3024
-Lossless Scaling,16.99,Very Positive,93,14466
-Digimon Story Time Stranger,319.9,Very Positive,94,7112
-The Planet Crafter,73.99,Overwhelmingly Positive,95,33498
-Mafia III: Definitive Edition,169.99,Mixed,60,15759
-Cuphead,36.99,Overwhelmingly Positive,96,61595
-DYNASTY WARRIORS: ORIGINS Visions of Four Heroes,174.0,Mixed,60,936
-The Sims™ 4 Get Famous,179.0,Mixed,61,175
-DYSMANTLE,59.99,Very Positive,90,4769
-"Warhammer 40,000: Shootas, Blood & Teef",59.99,Very Positive,87,1331
-Storage Hunter Simulator,73.99,Mostly Positive,79,1608
-The Elder Scrolls IV: Oblivion Remastered,264.9,Mostly Positive,79,45790
-Strinova,0.0,Mostly Positive,77,10553
-Call of Duty®: Advanced Warfare - Gold Edition,329.9,Mixed,58,5757
-BALL x PIT,46.99,Overwhelmingly Positive,96,12923
-Crash Bandicoot™ 4: It’s About Time,219.9,Very Positive,83,1764
-ELDEN RING NIGHTREIGN The Forsaken Hollows,74.0,Mixed,56,3381
-Aces of Thunder,99.0,Mixed,56,805
-Overcooked! All You Can Eat,214.9,Mostly Positive,70,1477
-Crash Bandicoot™ N. Sane Trilogy,219.9,Very Positive,90,7082
-Dark and Darker,0.0,Mixed,66,45095
-House Flipper 2,107.99,Very Positive,86,8315
-Subnautica,124.5,Overwhelmingly Positive,96,172129
-Fate/Samurai Remnant,199.0,Very Positive,91,1196
-Car Mechanic Simulator 2021,73.99,Overwhelmingly Positive,95,15655
-FragPunk,0.0,Mostly Positive,75,22668
-Starfield,299.0,Mixed,57,83234
-Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars,249.5,Overwhelmingly Positive,95,1810
-"Ranch Simulator: Build, Hunt, Farm",47.49,Mostly Positive,77,10752
-Unravel Two,109.0,Mostly Positive,75,2542
-Megastore Simulator,44.49,Very Positive,88,175
-REMATCH,89.0,Mostly Positive,70,14889
-Call of Duty: World at War,109.9,Very Positive,92,32901
-Pummel Party,46.99,Very Positive,88,14141
-Species: Unknown,32.99,Overwhelmingly Positive,95,2749
-Kerbal Space Program,119.99,Overwhelmingly Positive,95,74445
-The Quarry,349.9,Very Positive,83,7116
-The Sims™ 4 Businesses & Hobbies Expansion Pack,179.0,Mostly Positive,73,90
-Barony: Deserters & Disciples,26.49,Very Positive,92,138
-Dragon Age™: The Veilguard,249.0,Mixed,68,28412
-"Warhammer 40,000: Rogue Trader",179.08,Very Positive,86,16676
-STALCRAFT: X,0.0,Mixed,67,15102
-Inscryption,49.99,Overwhelmingly Positive,96,74058
-Snowbreak: Containment Zone,0.0,Mostly Positive,72,3983
-Call of Duty®: Vanguard,329.9,Mixed,67,1387
-Party Animals,64.95,Very Positive,89,16612
-DOOM + DOOM II,49.99,Overwhelmingly Positive,96,16503
-BLEACH Rebirth of Souls,261.9,Mostly Positive,71,2518
-Rivals of Aether II,79.99,Mostly Positive,78,5383
-Rogue Factory,32.99,Mostly Positive,75,99
-Slay the Princess — The Pristine Cut,54.99,Overwhelmingly Positive,97,21083
-SULFUR,57.83,Very Positive,90,3962
-Teardown,89.99,Overwhelmingly Positive,95,70282
-Liar's Bar,23.5,Very Positive,89,14542
-DEAD OR ALIVE 6,299.0,Mostly Positive,73,1700
-WolfQuest: Anniversary Edition,88.99,Overwhelmingly Positive,97,9275
-Atelier Resleriana: The Red Alchemist & the White Guardian,299.0,Very Positive,90,581
-Gray Zone Warfare,129.9,Mostly Positive,71,39979
-Sekiro™: Shadows Die Twice - GOTY Edition,274.0,Very Positive,93,84349
-Call of Duty® 4: Modern Warfare® (2007),109.9,Very Positive,92,10618
-Beat Saber,88.99,Overwhelmingly Positive,95,52751
-RimWorld - Biotech,73.99,Very Positive,94,1988
-NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS,229.9,Mixed,55,1275
-Atelier Ryza 3: Alchemist of the End & the Secret Key DX,199.0,Positive,80,41
-The Sims™ 4 Cats & Dogs,179.0,Mixed,66,608
-DELTARUNE,73.99,Overwhelmingly Positive,98,60639
-Risk of Rain 2: Survivors of the Void,28.99,Very Positive,87,4153
-Borderlands 2,44.99,Very Positive,90,121655
-Starward,0.0,Mostly Positive,75,661
-DARK SOULS™ III,229.9,Very Positive,94,104504
-Street Fighter™ 6 - Year 2 Character Pass,129.0,Mixed,56,164
-Sifu,75.99,Very Positive,92,7210
-Crysis 3 Remastered,56.99,Very Positive,88,1361
-Atelier Ryza: Ever Darkness & the Secret Hideout DX,199.0,Mostly Positive,70,179
-The Sims™ 4 Life & Death Expansion Pack,179.0,Mostly Positive,76,104
-Texas Hold'em Poker: Pokerist,0.0,Mixed,68,336
-Dead by Daylight - Resident Evil Chapter,41.99,Very Positive,82,1590
-LEGO® Harry Potter™ Collection,199.99,Very Positive,81,1055
-ZEPHON,59.99,Very Positive,84,1569
-Carmageddon: Rogue Shift,107.99,Mixed,54,437
+Slay the Spire 2,74.99,Overwhelmingly Positive,97,5075
+Counter-Strike 2,0.0,Very Positive,86,2494622
+Marathon,164.9,Very Positive,91,5546
+Resident Evil Requiem,299.0,Overwhelmingly Positive,96,29778
+Where Winds Meet,0.0,Very Positive,87,58065
+Poker Night at the Inventory,32.99,Overwhelmingly Positive,95,1542
+Rust,119.99,Very Positive,86,515453
+Apex Legends™,0.0,Mostly Positive,76,436421
+PUBG: BATTLEGROUNDS,0.0,Mixed,66,442254
+ICARUS,101.99,Mostly Positive,76,27716
+Limbus Company,0.0,Very Positive,92,40853
+EA SPORTS FC™ 26,299.0,Mixed,45,13410
+WWE 2K26,379.99,Mixed,50,58
+Cities: Skylines,115.99,Very Positive,92,98372
+Tom Clancy's Rainbow Six Siege,0.0,Very Positive,82,759663
+ARC Raiders,171.8,Very Positive,86,174519
+Slay the Spire,74.99,Overwhelmingly Positive,97,73043
+"Warhammer 40,000: Space Marine 2",199.9,Very Positive,86,87789
+Marvel Rivals,0.0,Mostly Positive,78,269467
+Tom Clancy’s The Division® 2,149.99,Mostly Positive,79,13901
+Dota 2,0.0,Very Positive,88,822789
+Warframe,0.0,Very Positive,91,287909
+Satisfactory,107.99,Overwhelmingly Positive,97,129152
+Mewgenics,88.99,Very Positive,91,20373
+Esoteric Ebb,73.99,Overwhelmingly Positive,96,779
+R.E.P.O.,29.99,Overwhelmingly Positive,96,120881
+War Thunder,0.0,Mostly Positive,74,300240
+Black Desert,17.46,Mostly Positive,72,35225
+NBA 2K26,429.9,Mostly Positive,74,6710
+Climber Animals: Together,13.79,Mostly Positive,75,1803
+HELLDIVERS™ 2,199.5,Very Positive,83,609983
+The Bazaar,59.99,Very Positive,80,4733
+Yu-Gi-Oh! Master Duel,0.0,Mostly Positive,73,47219
+Tainted Grail: The Fall of Avalon,121.99,Very Positive,88,15637
+Dune: Awakening,179.0,Mostly Positive,71,43927
+Dead by Daylight,69.99,Mostly Positive,79,249656
+Eternal Return,0.0,Very Positive,80,12747
+Dead Cells,47.49,Overwhelmingly Positive,96,43167
+Grand Theft Auto V Enhanced,149.9,Mostly Positive,78,53187
+Overwatch®,0.0,Mostly Negative,37,146747
+Poppy Playtime,0.0,Very Positive,87,53835
+Delta Force,0.0,Mixed,65,64025
+The Crew Motorfest,299.99,Mostly Positive,77,7138
+Super Battle Golf,19.99,Overwhelmingly Positive,95,2626
+The Bazaar - Karnok,59.99,Mixed,54,142
+Resident Evil 4,169.0,Overwhelmingly Positive,96,59194
+Docked,99.9,Mixed,61,221
+Umamusume: Pretty Derby,0.0,Very Positive,93,37329
+VRChat,0.0,Mostly Positive,71,171258
+Wallpaper Engine,17.99,Overwhelmingly Positive,98,221508
+Heartopia,0.0,Mixed,66,5150
+Path of Exile,0.0,Very Positive,88,140306
+The Riftbreaker,88.99,Very Positive,90,8497
+Assassin’s Creed Shadows,349.99,Mostly Positive,78,14249
+Kingdom Rush 5: Alliance TD,59.99,Very Positive,84,1678
+Desynced,88.99,Very Positive,82,1393
+Baldur's Gate 3,199.99,Overwhelmingly Positive,96,436040
+Lost and Found Co.,54.99,Very Positive,100,50
+Supermarket Simulator,59.99,Very Positive,93,32046
+ELDEN RING,274.5,Very Positive,94,422912
+Diablo® IV,229.9,Mostly Positive,73,17125
+Valheim,79.09,Very Positive,94,252863
+The Lord of the Rings: Return to Moria™,88.99,Very Positive,80,6236
+The Sims™ 4,0.0,Very Positive,87,101299
+Deep Rock Galactic,57.99,Overwhelmingly Positive,97,168110
+Battlefield™ 6,299.0,Mixed,69,136504
+Wuthering Waves,0.0,Very Positive,90,22169
+Lightyear Frontier,73.99,Very Positive,83,2055
+HITMAN World of Assassination,88.99,Very Positive,87,26764
+Euro Truck Simulator 2,61.99,Overwhelmingly Positive,97,138327
+REANIMAL,107.99,Very Positive,82,3709
+MapleStory,0.0,Mixed,61,12776
+Stardew Valley,24.99,Overwhelmingly Positive,98,378892
+The Legend of Khiimori,150.59,Mostly Positive,78,529
+Fallout 76,155.0,Mostly Positive,75,44770
+World of Tanks,0.0,Mostly Positive,74,24177
+eFootball™,0.0,Mixed,47,27334
+Anno 117: Pax Romana,299.99,Mixed,66,4556
+Schedule I,59.99,Overwhelmingly Positive,98,180576
+Avatar: Frontiers of Pandora™,149.99,Mostly Positive,76,6874
+PEAK,23.99,Overwhelmingly Positive,95,118460
+Microsoft Flight Simulator (2020) 40th Anniversary Edition,249.95,Mostly Positive,78,43126
+Quarantine Zone: The Last Check,59.99,Very Positive,80,4441
+Team Fortress 2,0.0,Very Positive,89,728170
+The Walking Trade,32.99,Very Positive,80,126
+Homura Hime,73.99,Very Positive,87,338
+"Warhammer 40,000: Darktide",149.95,Mostly Positive,74,70579
+Diablo II: Resurrected – Infernal Edition,174.9,Very Positive,88,2207
+Magic: The Gathering Arena,0.0,Mixed,59,19168
+ARK: Survival Ascended,220.0,Mixed,59,51027
+Farming Simulator 25,143.95,Very Positive,84,12686
+RV There Yet?,26.49,Very Positive,90,26122
+Arena Breakout: Infinite,0.0,Mostly Positive,77,22052
+Phasmophobia,59.99,Overwhelmingly Positive,96,347307
+YAPYAP,32.99,Very Positive,83,2234
+Atomic Heart,199.9,Mostly Positive,78,12471
+NINJA GAIDEN 4,299.0,Very Positive,88,2295
+FINAL FANTASY XIV Online,52.99,Very Positive,86,59647
+Planet of Lana II,59.99,Positive,94,34
+Once Human,0.0,Mostly Positive,79,79603
+Far Cry® 5,179.99,Very Positive,80,67916
+Monster Hunter Wilds,279.0,Mixed,69,80191
+Batman™: Arkham Knight,89.99,Very Positive,92,48351
+Cyberpunk 2077,199.9,Very Positive,88,367591
+Resident Evil 2,169.0,Overwhelmingly Positive,96,50708
+Sid Meier's Civilization VII,499.5,Mixed,50,26560
+Human Fall Flat,37.99,Overwhelmingly Positive,95,30270
+RimWorld,101.99,Overwhelmingly Positive,97,114962
+Outer Wilds,67.99,Overwhelmingly Positive,95,48842
+Hearts of Iron IV,188.99,Very Positive,91,118970
+Battlefield™ REDSEC,0.0,Mixed,43,9385
+HexBreaker Ⅱ,59.99,Mixed,46,115
+Raft,36.99,Very Positive,93,126788
+BeamNG.drive,59.99,Overwhelmingly Positive,97,191937
+Microsoft Flight Simulator 2024,299.99,Mixed,52,10915
+Street Fighter™ 6,179.0,Very Positive,85,19196
+Split Fiction,199.0,Overwhelmingly Positive,96,21362
+The Elder Scrolls® Online,61.5,Very Positive,81,73111
+Path of Exile 2,79.8,Mostly Positive,75,89201
+Dark and Darker,0.0,Mixed,66,45371
+Bodycam,101.99,Mostly Positive,73,22411
+Forza Horizon 5,249.0,Very Positive,88,88505
+Terraria,32.99,Overwhelmingly Positive,97,585584
+Songs of Conquest,116.29,Very Positive,85,5759
+World of Warships,0.0,Very Positive,80,48059
+Chained Together,16.99,Very Positive,91,19289
+Crusader Kings III,188.99,Very Positive,90,47712
+Roadside Research,31.99,Very Positive,86,1570
+Clair Obscur: Expedition 33,221.84,Overwhelmingly Positive,96,95214
+Palworld,88.99,Overwhelmingly Positive,95,149071
+Cities: Skylines II,188.99,Mixed,54,31933
+THE FINALS,0.0,Very Positive,80,147949
+Call of Duty®: Black Ops 7,349.9,Mostly Negative,35,1948
+Assassin's Creed® Odyssey,179.99,Very Positive,89,57456
+NARAKA: BLADEPOINT,0.0,Very Positive,81,23314
+Kingdom Rush 5: Alliance TD - Dragon Wars Campaign,16.99,Mostly Negative,26,402
+Factorio,101.99,Overwhelmingly Positive,98,113537
+Mount & Blade II: Bannerlord,199.99,Very Positive,87,95568
+DYSPLACED,73.99,Very Positive,85,55
+Arma Reforger,149.99,Mostly Positive,78,26192
+Nioh 3,349.0,Very Positive,82,3749
+DREDGE,89.99,Overwhelmingly Positive,96,30036
+FOR HONOR™,129.99,Mixed,69,55975
+World of Sea Battle,0.0,Mostly Positive,73,1938
+Geometry Dash,16.99,Very Positive,93,250757
+Manor Lords,79.99,Very Positive,87,37184
+Megabonk,32.99,Very Positive,94,53391
+Ship Graveyard Simulator 2,73.99,Mostly Positive,76,1817
+Banquet for Fools,59.99,Very Positive,93,274
+Far Cry® 6,249.99,Mixed,67,12120
+Resident Evil Requiem - Deluxe Kit,67.0,Very Positive,92,212
+Half Sword,73.99,Mixed,68,14732
+ELDEN RING NIGHTREIGN,197.9,Very Positive,87,71227
+Goat Simulator 3,88.99,Overwhelmingly Positive,97,5115
+Tom Clancy's Ghost Recon® Wildlands,149.99,Very Positive,80,36650
+Dispatch,88.99,Overwhelmingly Positive,97,98614
+MOBILE SUIT GUNDAM BATTLE OPERATION 2,0.0,Mostly Negative,34,6657
+No Rest for the Wicked,116.99,Very Positive,87,24346
+American Truck Simulator,61.99,Overwhelmingly Positive,97,90500
+Sons Of The Forest,88.99,Very Positive,88,111451
+Coral Island,89.99,Very Positive,89,13149
+The Elder Scrolls V: Skyrim Special Edition,149.0,Very Positive,94,124370
+Lost Ark,0.0,Mixed,67,105033
+Black Myth: Wukong,229.99,Very Positive,93,68061
+Tom Clancy's Ghost Recon® Breakpoint,179.0,Mostly Positive,72,17616
+Escape Simulator 2,50.0,Very Positive,93,1584
+Red Dead Redemption 2,299.9,Very Positive,91,287798
+Project Zomboid,59.99,Very Positive,94,144276
+Anno 1800,179.99,Mostly Positive,78,11380
+Star Wars Outlaws,349.99,Mostly Positive,71,5889
+iRacing Arcade,73.99,Mixed,69,471
+Guild Wars 2®,0.0,Very Positive,88,17194
+DrainSim,74.99,Very Positive,94,182
+Conqueror's Blade,0.0,Mostly Positive,73,6498
+The Binding of Isaac: Rebirth,27.99,Overwhelmingly Positive,97,140354
+Enshrouded,89.99,Very Positive,87,45045
+Scott Pilgrim EX,88.99,Very Positive,83,179
+Medieval Dynasty,129.0,Very Positive,89,18380
+DRAGON BALL: Sparking! ZERO,404.9,Very Positive,87,28220
+Far Cry® Primal,149.99,Very Positive,85,13509
+Sea of Thieves: 2025 Edition,179.0,Very Positive,89,144172
+Destiny 2,0.0,Mostly Positive,78,376551
+Escape from Tarkov,115.0,Mixed,60,9338
+Cloudheim,88.99,Very Positive,80,1044
+Stellaris,152.99,Very Positive,86,74275
+Age of Empires II: Definitive Edition,89.99,Overwhelmingly Positive,95,59253
+Stray,89.99,Overwhelmingly Positive,97,76479
+Car Mechanic Simulator 2021,73.99,Overwhelmingly Positive,95,15775
+theHunter: Call of the Wild™,59.99,Very Positive,90,60983
+Ready or Not,131.99,Mostly Positive,75,140459
+iRacing,32.99,Very Positive,81,2781
+The First Descendant,0.0,Mixed,64,49966
+Call of Duty®: Warzone™,0.0,Mostly Negative,29,20568
+Overcooked! 2,104.99,Very Positive,93,13978
+Rain World,73.99,Overwhelmingly Positive,95,27515
+Hell Let Loose,169.9,Very Positive,83,60777
+Disney Dreamlight Valley,147.45,Very Positive,91,15004
+StarRupture,70.39,Very Positive,82,4930
+F1® 25,249.0,Very Positive,87,7576
+Cult of the Lamb,64.95,Overwhelmingly Positive,96,57231
+Dead Cells: Return to Castlevania,32.99,Very Positive,86,860
+Assassin's Creed Valhalla,199.99,Mixed,68,13828
+Assassin's Creed® Origins,179.99,Very Positive,84,35587
+Little Nightmares II,127.45,Very Positive,93,15278
+Parkitect,88.99,Very Positive,94,4612
+Holdfast: Nations At War,59.99,Very Positive,90,17343
+Marvel's Spider-Man 2,249.9,Very Positive,81,13634
+Totally Accurate Battle Simulator,59.99,Overwhelmingly Positive,98,80597
+Gray Zone Warfare,159.9,Mostly Positive,71,40155
+Little Nightmares,84.9,Very Positive,94,18663
+Escape the Backrooms,25.99,Very Positive,89,35376
+ELDEN RING Shadow of the Erdtree,182.9,Very Positive,85,41063
+GTFO,74.99,Very Positive,88,25076
+Car Service Together,59.99,Very Positive,83,1839
+Kingdom Come: Deliverance II,299.0,Very Positive,93,60323
+Starward,0.0,Mostly Positive,75,682
+Persona5: The Phantom X,0.0,Mixed,47,8297
+World of Tanks Blitz,0.0,Mostly Positive,74,24120
+Resident Evil 7 Biohazard,89.0,Very Positive,94,29071
+Hunt: Showdown 1896,87.99,Mostly Positive,77,92636
+Fallout 4,59.99,Very Positive,80,179899
+RAID: Shadow Legends,0.0,Mixed,58,1275
+Lords Mobile: Kingdom Wars,0.0,Mixed,61,1737
+Icarus: Great Hunts Campaigns,73.99,Mixed,60,120
+IdleOn,0.0,Mostly Positive,78,20245
+ARK: Survival Evolved,46.99,Very Positive,80,252731
+The Quinfall,44.99,Mixed,57,2377
+Teenage Mutant Ninja Turtles: Shredder's Revenge,94.99,Overwhelmingly Positive,96,5777
+Frostpunk 2,119.95,Mostly Positive,78,9014
+Solasta: Crown of the Magister,88.99,Very Positive,87,13219
+Wizardry Variants Daphne,0.0,Mixed,66,1174
+Tom Clancy’s The Division™,89.99,Mostly Positive,73,26754
+Star Trek: Voyager - Across the Unknown,149.99,Mostly Positive,77,2035
+Grounded 2,149.0,Very Positive,85,10193
+Blue Prince,88.99,Very Positive,86,12508
+Equinox: Homecoming,46.99,Very Positive,80,754
+SIGNALIS,59.99,Overwhelmingly Positive,96,19573
+Kingdom Rush Vengeance - Tower Defense,37.99,Very Positive,91,2000
+Shadowverse: Worlds Beyond,0.0,Mostly Negative,37,6313
+Slime Rancher 2,89.99,Very Positive,94,22431
+Total War: WARHAMMER III,249.9,Mixed,69,52905
+Assassin's Creed® Unity,89.99,Mostly Positive,75,24668
+Machine Mind,54.95,Mixed,51,45
+STALCRAFT: X,0.0,Mixed,66,15266
+EA SPORTS™ Madden NFL 26,179.4,Mixed,51,4057
+Summoners War,0.0,Mixed,66,3772
+inZOI,149.9,Mostly Positive,78,12352
+ULTRAKILL,59.99,Overwhelmingly Positive,97,134521
+Hollow Knight: Silksong,59.99,Very Positive,93,136191
+Cyberpunk 2077: Phantom Liberty,99.99,Very Positive,91,10292
+Never Grave: The Witch and The Curse,52.49,Mixed,61,181
+Star Trek Online,0.0,Mostly Positive,79,16444
+RoadCraft,159.9,Mostly Positive,72,6260
+Infinity Nikki,0.0,Mixed,53,4817
+Age of Empires IV: Anniversary Edition,99.99,Very Positive,86,27330
+Jurassic World Evolution 3,226.0,Very Positive,93,4990
+Date Everything!,107.0,Very Positive,94,5346
+Hades II,88.99,Overwhelmingly Positive,96,61207
+Reverse: 1999,0.0,Very Positive,94,2872
+Hobo: Tough Life,88.99,Very Positive,80,2294
+Core Keeper,59.99,Very Positive,94,22297
+Season 2 Battlefield Pro - Battlefield™ 6 and REDSEC,109.0,Mixed,59,135
+Legacy of Kain: Defiance Remastered,74.99,Very Positive,98,230
+WRC 7 FIA World Rally Championship,47.99,Mostly Positive,75,1390
+Mount & Blade II: Bannerlord - War Sails,119.99,Mixed,55,2144
+God of War Ragnarök,249.9,Very Positive,89,14122
+War Robots,0.0,Mixed,60,12010
+ARC Raiders - The Bonecrown Set,85.92,Very Positive,88,144
+It Takes Two,199.0,Overwhelmingly Positive,95,45541
+Starsand Island,76.92,Very Positive,92,2463
+Cairn,88.99,Very Positive,94,7031
+Hell is Us,179.99,Very Positive,86,1691
+Call of Duty®: Black Ops III,329.9,Very Positive,90,114385
+Don't Starve Together,27.99,Overwhelmingly Positive,95,80241
+STAR WARS™: The Old Republic™,0.0,Very Positive,90,50659
+The Outlast Trials,107.99,Very Positive,94,36661
+Assetto Corsa,59.99,Very Positive,93,57341
+Japanese Rural Life Adventure,73.99,Very Positive,87,57
+Risk of Rain 2,59.99,Overwhelmingly Positive,95,158608
+Far Cry® 4,89.99,Very Positive,81,23254
+Workers & Resources: Soviet Republic,79.99,Very Positive,89,8023
+Escape Simulator,50.0,Overwhelmingly Positive,95,8757
+Balatro,44.99,Overwhelmingly Positive,98,97535
+Watch_Dogs® 2,149.99,Very Positive,82,24191
+Europa Universalis V,230.99,Mostly Positive,75,11645
+WRC 9 FIA World Rally Championship,69.99,Very Positive,81,423
+Borderlands 4,379.9,Mixed,62,39943
+Euro Truck Simulator 2 - Nordic Horizons,56.99,Very Positive,92,1108
+Left 4 Dead 2,32.99,Overwhelmingly Positive,97,223981
+Celeste,59.99,Overwhelmingly Positive,97,57576
+Mortal Kombat 11,479.99,Very Positive,86,25191
+Le Mans Ultimate,200.0,Mostly Positive,78,5282
+DayZ,169.0,Mostly Positive,74,174058
+Here Comes The Swarm,59.99,Positive,95,24
+Blasphemous,133.9,Very Positive,90,17957
+PAYDAY 2,32.99,Very Positive,87,173839
+Ravenswatch,74.99,Very Positive,85,7531
+Brawlhalla,0.0,Mostly Positive,79,172346
+Planet of Lana,59.99,Very Positive,93,3176
+Assassin's Creed Mirage,209.99,Mostly Positive,76,4524
+Dying Light: The Beast,249.0,Very Positive,88,24125
+GrandChase,0.0,Mixed,63,5181
+Box Bakery,41.99,Positive,93,30
+Astral Party,0.0,Mostly Positive,76,1731
+For The King II,74.99,Mostly Positive,79,5057
+Lethal Company,32.99,Overwhelmingly Positive,97,272664
+MENACE,79.99,Very Positive,91,5654
+Bellwright,88.99,Very Positive,80,8849
+Among Us,14.99,Very Positive,92,369528
+Squad,134.99,Very Positive,84,81759
+Pummel Party,46.99,Very Positive,88,14192
+Russian Fishing 4,0.0,Mostly Positive,78,7095
+Resident Evil Village,169.0,Very Positive,94,43030
+7 Days to Die,121.99,Very Positive,85,123375
+ONE PIECE Bounty Rush,0.0,Mostly Positive,70,2192
+SnowRunner,99.9,Very Positive,89,17475
+Party Animals,64.95,Very Positive,89,16717
+Warhammer: Vermintide 2,88.99,Very Positive,90,43443
+WorldBox - God Simulator,59.99,Overwhelmingly Positive,96,27204
+Bloons TD 6,27.89,Overwhelmingly Positive,97,221578
+Resident Evil 3,169.0,Very Positive,82,25893
+MIMESIS,32.99,Very Positive,81,1521
+Gang Beasts,59.99,Very Positive,85,24097
+Potion Craft: Alchemist Simulator,59.99,Very Positive,93,15827
+Resident Evil 5,89.0,Very Positive,84,15177
+The Alters,101.99,Very Positive,88,5100
+Stellar Blade™,249.9,Overwhelmingly Positive,95,15071
+Fishing Planet,0.0,Very Positive,84,27443
+Factorio: Space Age,101.99,Very Positive,91,4113
+DRAGON QUEST VII Reimagined,249.9,Very Positive,88,1550
+The Sims™ 3,79.0,Very Positive,86,20258
+FragPunk,0.0,Mostly Positive,75,22886
+Call to Arms - Gates of Hell: Ostfront,101.99,Very Positive,85,11877
+Streets of Rage 4,92.45,Very Positive,93,6866
+The Last of Us™ Part II Remastered,199.9,Very Positive,91,12237
+Berry Bury Berry,26.49,Overwhelmingly Positive,98,2847
+Vampyr,139.9,Mostly Positive,76,8531
+Digimon Story Time Stranger,319.9,Very Positive,93,7262
+DYNASTY WARRIORS: ORIGINS,349.0,Very Positive,91,4033
+Garry's Mod,25.99,Overwhelmingly Positive,97,521396
+Age of Mythology: Retold,99.99,Very Positive,90,9578
+MY HERO ULTRA RUMBLE,0.0,Mixed,66,11473
+Aimlabs,0.0,Very Positive,91,64813
+No Man's Sky,162.0,Very Positive,81,178126
+Ghost of Tsushima DIRECTOR'S CUT,249.9,Very Positive,93,35921
+The Last of Us™ Part I,249.9,Very Positive,83,26897
+Hollow Knight,46.99,Overwhelmingly Positive,97,173029
+Torchlight: Infinite,0.0,Mixed,62,7551
+Strinova,0.0,Mostly Positive,77,10632
+Solo Leveling: ARISE OVERDRIVE,149.9,Mostly Positive,75,2430
+Tabletop Simulator,59.99,Overwhelmingly Positive,96,30773
+Disco Elysium - The Final Cut,75.49,Very Positive,92,55005
+Frostpunk,88.99,Very Positive,92,37813
+High On Life 2,162.0,Mixed,68,1525
+CODE VEIN II,304.5,Mixed,63,2112
+TEKKEN 8,296.9,Mixed,58,24703
+Against the Storm,59.99,Overwhelmingly Positive,95,18015
+Albion Online,0.0,Mostly Positive,74,26281
+TCG Card Shop Simulator,41.99,Overwhelmingly Positive,97,31239
+Beer Manufacture Simulator,32.99,Positive,94,19
+Trailmakers,47.49,Very Positive,93,19324
+Contraband Police,89.99,Overwhelmingly Positive,95,10044
+Halo: The Master Chief Collection,199.0,Very Positive,91,159573
+Haste,59.99,Very Positive,93,7693
+PowerWash Simulator 2,74.9,Very Positive,92,6250
+MyVoiceZoo,10.49,Very Positive,94,1819
+Laysara: Summit Kingdom,73.99,Very Positive,82,1095
+"Warhammer 40,000: Dawn of War - Definitive Edition",89.99,Very Positive,85,5787
+Throne and Liberty,0.0,Mixed,62,32201
+DCS World Steam Edition,0.0,Very Positive,84,22386
+Batman™: Arkham Origins,89.99,Very Positive,89,20611
+Tropico 6,179.0,Very Positive,87,9678
+SULFUR,73.99,Very Positive,89,4123
+Gotham Knights,259.99,Mostly Positive,70,11080
+Age of Wonders 4,188.99,Very Positive,83,10247
+Content Warning,23.99,Very Positive,93,32083
+Car Dealer Simulator,61.25,Very Positive,87,3508
+NosTale - Anime MMORPG,0.0,Mixed,62,685
+Cult of the Lamb: Woolhaven,49.99,Very Positive,93,969
+Cuphead,36.99,Overwhelmingly Positive,96,61952
+Subnautica,124.5,Overwhelmingly Positive,96,173060
+Kenshi,57.99,Overwhelmingly Positive,95,46091
+VEIN,59.99,Very Positive,90,6231
+DELTARUNE,73.99,Overwhelmingly Positive,98,61525
+KARDS - The WW2 Card Game,0.0,Very Positive,81,10186
+Resident Evil 6,89.0,Mostly Positive,72,13550
+Train Sim World® 6,107.99,Mostly Positive,78,1087
+Warspear Online,0.0,Mixed,59,392
+ASKA,73.99,Mostly Positive,79,5111
+Sid Meier’s Civilization® VI,129.0,Very Positive,84,105148
+Graveyard Keeper,59.99,Very Positive,84,16730
+CloverPit,32.99,Very Positive,90,10517
+Liar's Bar,23.5,Very Positive,89,14633
+Deep Rock Galactic: Survivor,41.99,Very Positive,87,22881
+The Riftbreaker: Heart of the Swamp,32.99,Mixed,65,208
+The Forest,37.99,Overwhelmingly Positive,95,174687
+Pioneers of Pagonia,101.99,Mostly Positive,75,1301
+PGA TOUR 2K25,499.9,Mixed,69,2703
+Backrooms: Escape Together,32.99,Very Positive,89,10612
+The Isle,59.99,Mostly Positive,77,54040
+Taimanin Squad,0.0,Mostly Negative,39,299
+Terra Invicta,79.99,Very Positive,82,5959
+Resident Evil 4 - Separate Ways,57.0,Very Positive,94,3011
+House Flipper 2,107.99,Very Positive,86,8437
+Idol Party 2 - Love Vibe,0.0,Mixed,68,308
+Battle Brothers,59.99,Very Positive,89,14560
+Blue Archive,0.0,Very Positive,93,8540
+RimWorld - Odyssey,73.99,Very Positive,92,1926
+Far Cry 3,59.99,Very Positive,84,41160
+"Warhammer 40,000: Rogue Trader",124.99,Very Positive,86,16920
+Kingdom Rush 5: Alliance TD - Wukong's Journey Campaign,16.99,Very Positive,85,511
+Whiskerwood,59.99,Very Positive,94,1163
+The Riftbreaker: Into The Dark,32.99,Mixed,68,231
+Assassin's Creed® Syndicate,89.99,Mostly Positive,78,9821
+The Riftbreaker: Metal Terror,32.99,Mostly Positive,79,305
+Dice A Million,20.0,Very Positive,90,432
+Sekiro™: Shadows Die Twice - GOTY Edition,274.0,Very Positive,93,84639
+S.T.A.L.K.E.R. 2: Heart of Chornobyl,239.0,Mostly Positive,77,41027
+Undertale,19.99,Overwhelmingly Positive,96,157421
+Deadzone: Rogue,62.49,Very Positive,89,6941
+Palia,0.0,Very Positive,88,23967
+HumanitZ,57.99,Mostly Positive,73,3561
+Car For Sale Simulator 2023,52.49,Mostly Positive,77,4503
+Angel Legion,0.0,Very Positive,80,2391
+Goat Simulator: Remastered,100.94,Very Positive,84,829
+The Planet Crafter,73.99,Overwhelmingly Positive,95,33829
+Wizard101,0.0,Very Positive,83,8260
+Fallout Shelter,0.0,Very Positive,85,31885
+Incursion Red River,65.11,Mostly Positive,75,4608
+Age of Empires II: DE – The Last Chieftains,69.0,Mixed,50,365
+Grounded,197.72,Very Positive,92,39715
+Lossless Scaling,16.99,Very Positive,93,14728
+DRACU-RIOT!,101.99,Very Positive,98,311
+Slime Rancher,59.99,Overwhelmingly Positive,98,63901
+The Last Caretaker,97.99,Very Positive,84,5730
+The Witcher 3: Wild Hunt,129.99,Overwhelmingly Positive,96,233185
+DAVE THE DIVER,59.99,Overwhelmingly Positive,96,47260
+Call of Duty®: Black Ops 7 - BlackCell (Season 02),164.9,Mixed,44,36
+Planet Zoo,100.0,Very Positive,91,41228
+Animal Shelter 2,73.99,Very Positive,80,851
+Crime Simulator,85.58,Very Positive,82,1606
+Assetto Corsa Rally,96.99,Very Positive,85,3361
+Trepang2,109.0,Very Positive,94,10899
+Drop Duchy,46.99,Very Positive,91,1411
+Teardown,89.99,Overwhelmingly Positive,95,70803
+Shape of Dreams,71.99,Very Positive,94,5558
+Goat Simulator,37.19,Very Positive,90,29955
+Genome Guardian 2,35.61,Positive,100,31
+South Park™: The Fractured But Whole™,139.99,Very Positive,82,16611
+The Elder Scrolls IV: Oblivion Remastered,264.9,Mostly Positive,79,46069
+Insurgency: Sandstorm,99.9,Very Positive,86,58932
+PLATiNA :: LAB,169.99,Very Positive,87,906
+Escape From Duckov,69.07,Very Positive,93,9871
+THE VIG,54.99,Very Positive,97,209
+SMITE 2,0.0,Mixed,54,13014
+Arma 3,99.99,Very Positive,91,109582
+Dead Cells: The Queen and the Sea,10.89,Very Positive,89,563
+Conan Exiles,99.49,Mostly Positive,79,37373
+Nuclear Option,54.99,Overwhelmingly Positive,95,5637
+Game of Thrones Winter is Coming,0.0,Mixed,58,1097
+Empires of the Undergrowth,59.99,Overwhelmingly Positive,95,9951
+Dead Cells: Fatal Falls,10.89,Very Positive,93,513
+Dead Cells: The Bad Seed,10.89,Very Positive,93,754
+Horsey Game,32.99,Very Positive,96,260
+Dragon Traveler,0.0,Mixed,69,251
+The Wandering Village,88.99,Very Positive,92,3749
+Cast n Chill,46.99,Overwhelmingly Positive,96,4018
+PAYDAY 3,149.0,Mixed,43,30835
+TEKKEN 7,162.5,Very Positive,91,30608
+Once Upon A KATAMARI,182.9,Very Positive,92,1231
+Assetto Corsa Competizione,159.0,Very Positive,92,13559
+V Rising,98.14,Very Positive,89,53458
+SILENT HILL f,349.9,Very Positive,82,7869
+RimWorld - Biotech,73.99,Very Positive,93,1995
+Risk of Rain 2: Alloyed Collective,28.99,Overwhelmingly Positive,95,2715
+Soulmask,89.99,Mostly Positive,79,5707
+Riders Republic,169.99,Very Positive,81,6901
+Blood Strike,0.0,Mostly Positive,77,5053
+Infection Free Zone,69.0,Very Positive,84,6434
+World War Z,99.9,Very Positive,85,6630
+Starfield,299.0,Mixed,57,83412
+LEGO® Batman™ 3: Beyond Gotham,89.99,Very Positive,85,3140
+Resident Evil,89.0,Very Positive,91,11292
+Kromlech,88.99,Negative,17,29
+Outer Wilds - Echoes of the Eye,43.99,Very Positive,89,3769
+Kingdom Rush Origins - Tower Defense,28.99,Very Positive,94,1607
+ARK: Astraeos,93.0,Mixed,46,628
+ROMANCE OF THE THREE KINGDOMS 8 REMAKE,299.0,Mostly Positive,70,344
+End of Zoe,67.0,Very Positive,87,1180
+The Binding of Isaac: Repentance,98.96,Very Positive,81,6458
+Abiotic Factor,101.99,Overwhelmingly Positive,96,25442
+Watch Dogs®: Legion,249.99,Mixed,58,4465
+RuneScape: Dragonwilds,114.99,Very Positive,81,18651
+Golf With Your Friends,86.4,Very Positive,89,35896
+Gunfire Reborn,55.0,Overwhelmingly Positive,96,36207
+OMSI 2: Steam Edition,88.99,Very Positive,81,2354
+Assassin’s Creed® Brotherhood,59.99,Very Positive,86,8688
+SOS OPS!,15.0,Mostly Positive,77,1676
+We Were Here Forever,54.99,Very Positive,93,5625
+VOIN,54.99,Very Positive,94,1652
+Far Cry® New Dawn,119.99,Mostly Positive,74,14069
+Assassin's Creed® III Remastered,119.99,Mixed,66,4893
+Governor of Poker 3,0.0,Mixed,64,6385
+9 Kings,39.99,Very Positive,93,8607
+Fallout: New Vegas,39.0,Overwhelmingly Positive,96,164764
+The Roottrees are Dead,59.99,Overwhelmingly Positive,97,4238
+Broken Arrow,134.99,Mixed,61,8754
+Victoria 3,188.99,Mostly Positive,70,19740
+Opus Magnum,59.99,Overwhelmingly Positive,96,3090
+Pacific Drive,88.99,Very Positive,82,13223
+Tokyo Xtreme Racer,169.99,Overwhelmingly Positive,95,9754
+Vampire Survivors,12.99,Overwhelmingly Positive,98,125589
+Assassin's Creed 2,59.99,Very Positive,86,17325
+BitCraft Online,49.99,Mostly Positive,71,2195
+Card Cultivation,46.99,Mixed,46,182
+Starship Troopers: Extermination,88.99,Very Positive,82,20578
+Assassin’s Creed® IV Black Flag™,119.99,Very Positive,86,29817
+Fields of Mistria,44.49,Overwhelmingly Positive,98,19379
+REMATCH,119.0,Mostly Positive,70,15016
+Watch_Dogs™,94.99,Mostly Positive,74,18443
+Granblue Fantasy: Relink,129.9,Very Positive,92,11041
+Beat Saber,88.99,Overwhelmingly Positive,95,52779
+"No, I'm not a Human",46.99,Very Positive,92,8093
+Super Fantasy Kingdom,39.99,Very Positive,90,2576
+Parallel Experiment,32.99,Very Positive,82,502
+Alchemy Factory,54.99,Very Positive,90,1790
+Necesse,46.99,Very Positive,94,11520
+Kingdom Rush 5: Alliance TD - Colossal Dwarfare Campaign,16.99,Mixed,46,682
+ELDEN RING NIGHTREIGN The Forsaken Hollows,74.0,Mixed,56,3456
+Oxygen Not Included,45.99,Overwhelmingly Positive,96,47923
+Total War: WARHAMMER II,252.0,Very Positive,93,50675
+Skull and Bones,149.99,Mixed,69,1721
+Horizon Forbidden West™ Complete Edition,249.9,Very Positive,88,10241
+RoboCop: Rogue City - Unfinished Business,109.99,Very Positive,83,1498
+Hogwarts Legacy,249.99,Very Positive,91,139315
+ROUTINE,73.99,Very Positive,93,3627
+SurrounDead,38.49,Very Positive,91,13698
+Strange Antiquities,54.99,Overwhelmingly Positive,96,1813
+As We Descend,59.99,Very Positive,88,976
+Resident Evil 0,89.0,Mostly Positive,76,4677
+SILENT HILL 2,349.9,Very Positive,94,21523
+INAZUMA ELEVEN: Victory Road,374.9,Very Positive,93,1875
+"Warhammer 40,000: Gladius - Relics of War",117.62,Very Positive,81,5060
+The Dungeon Of Naheulbeuk: The Amulet Of Chaos,72.99,Very Positive,83,2148
+Travellers Rest,54.99,Very Positive,89,7572
+Scam Line,16.99,Very Positive,88,444
+Barony,59.99,Very Positive,91,8078
+RIDE 6,249.0,Mixed,65,279
+NASCAR 25,162.0,Mostly Positive,72,1351
+The Spell Brigade,30.49,Very Positive,89,3814
+Stoneshard,49.99,Mostly Positive,74,10795
+Company of Heroes 3,159.99,Mixed,63,12537
+What Remains of Edith Finch,55.99,Very Positive,94,17340
+Abyssus,73.99,Very Positive,87,2750
+Buckshot Roulette,9.99,Overwhelmingly Positive,96,32752
+ENDLESS™ Legend 2,99.99,Very Positive,84,1849
+UNO,29.99,Mostly Positive,70,26205
+Phantasy Star Online 2 New Genesis,0.0,Mixed,68,17820
+DARK SOULS™ III,229.9,Very Positive,94,105047
+KLETKA,32.99,Very Positive,89,1293
+Lost Eidolons: Veil of the Witch,73.99,Very Positive,80,1093
+Stronghold Crusader: Definitive Edition,59.99,Very Positive,90,3121
+Liftoff®: FPV Drone Racing,59.99,Overwhelmingly Positive,95,6432
+Two Point Museum,109.9,Overwhelmingly Positive,95,4383
+Fellowship,73.99,Mostly Positive,78,9265
+Thief Simulator,59.99,Very Positive,88,11066
+Chants of Sennaar,69.0,Overwhelmingly Positive,98,11620
+Wartales,129.99,Very Positive,86,12897
+Untitled Goose Game,59.99,Overwhelmingly Positive,96,9807
+The Lord of the Rings Online™,0.0,Very Positive,81,14088
+Hello Neighbor,88.99,Very Positive,83,8574
+Pathologic 3,112.18,Very Positive,88,902
+Hero's Land,0.0,Mixed,66,1437
+KovaaK's,35.61,Very Positive,93,21689
+Action Taimanin,0.0,Very Positive,80,3475
+The Binding of Isaac: Afterbirth,21.99,Very Positive,92,3651
+Zombie Army 4: Dead War,134.99,Very Positive,86,2726
+DEVOUR,32.99,Very Positive,90,20511
+MineMogul,46.99,Overwhelmingly Positive,96,2286
+Crime Scene Cleaner,120.58,Overwhelmingly Positive,98,12942
+South Park™: The Stick of Truth™,89.99,Overwhelmingly Positive,97,30093
+PARANORMASIGHT: The Mermaid's Curse,119.9,Overwhelmingly Positive,95,1162
+HER TREES : PUZZLE DREAM,13.79,Very Positive,98,363
+Borderlands 2,99.99,Very Positive,90,121809
+Keep Talking and Nobody Explodes,46.99,Overwhelmingly Positive,98,7907
+Call of Duty®: Black Ops II,329.9,Very Positive,84,12213
+BlazBlue Entropy Effect,59.99,Very Positive,94,4338
+RuneScape ®,0.0,Very Positive,82,21334
+RUINER,59.99,Very Positive,90,4510
+Texas Hold'em Poker: Pokerist,0.0,Mixed,68,370
+Assassin's Creed® Revelations,59.99,Very Positive,81,6170
+Town to City,73.99,Overwhelmingly Positive,97,3286
+Dungeons & Dragons Online®,0.0,Mostly Positive,71,5981
+SCUM,159.99,Mostly Positive,74,37159
+Creature Kitchen,26.49,Overwhelmingly Positive,99,2369
+God of War,199.9,Overwhelmingly Positive,96,58046
+Timberborn,101.99,Overwhelmingly Positive,95,20923
+"Warhammer 40,000: Boltgun",79.9,Very Positive,90,10755
+Voidtrain,88.99,Mostly Positive,73,4010
+Kingdom Rush  - Tower Defense,19.99,Overwhelmingly Positive,96,4409
+.hack//G.U. Last Recode,129.9,Very Positive,87,2245
+Grand Theft Auto IV: The Complete Edition,79.0,Very Positive,81,68130
+Brotato,16.99,Overwhelmingly Positive,96,29455
+7 Days to End with You,26.49,Very Positive,86,1036
+Steep™,89.99,Very Positive,84,12328
+Monster Lab Simulator,39.99,Mostly Positive,72,339
+Blade and Sorcery,88.99,Overwhelmingly Positive,96,48255
+Marvel’s Spider-Man Remastered,249.9,Overwhelmingly Positive,96,51776
+HUMANKIND™,159.0,Mixed,68,12102
+The Binding of Isaac: Afterbirth+,69.97,Mixed,66,3097
+FINAL FANTASY VII REMAKE INTERGRADE,174.9,Very Positive,87,18011
+Prince of Persia The Lost Crown,149.99,Very Positive,84,2659
+Species: Unknown,32.99,Overwhelmingly Positive,95,3083
+Yu-Gi-Oh! Duel Links,0.0,Very Positive,81,20211
+Galactic Civilizations IV,119.99,Mostly Positive,72,1532
+Monster Train 2,73.99,Overwhelmingly Positive,95,4654
+The Crew™ 2,149.99,Mostly Positive,77,26649
+Songs of Conquest - Roots,37.19,Very Positive,88,68
+Monster Hunter: World,129.0,Very Positive,92,113052
+Automobilista 2,119.99,Very Positive,90,5228
+Portal 2,32.99,Overwhelmingly Positive,98,168171
+Fast Food Simulator,46.99,Very Positive,91,3868
+HUNTDOWN,79.09,Very Positive,94,1881
+The First Berserker: Khazan,229.5,Very Positive,93,9058
+Farming Simulator 22,94.95,Very Positive,92,24952
+Noble Legacy,73.99,Mixed,69,549
+Uncrashed : FPV Drone Simulator,44.99,Very Positive,93,1860
+City Car Driving,47.99,Mostly Positive,73,6320
+Half-Life: Alyx,162.0,Overwhelmingly Positive,98,60326
+BALL x PIT,46.99,Overwhelmingly Positive,96,13341
+Soundpad,16.99,Overwhelmingly Positive,95,27472
+Foxhole,57.99,Very Positive,82,27517
+Wreckfest 2,101.99,Mostly Positive,72,2950
+SimRail - The Railway Simulator,101.99,Very Positive,80,897
+Kingdom Rush Frontiers - Tower Defense,19.99,Overwhelmingly Positive,95,2402
+Europa Universalis IV,188.99,Very Positive,87,47278
+WARNO,199.49,Very Positive,81,7922
+Blue Protocol: Star Resonance,0.0,Mixed,50,11311
+Crusader Kings III: All Under Heaven,115.99,Mixed,68,1882
+Train Simulator Classic,88.99,Mostly Positive,73,10550
+Gamblers Table,19.99,Mostly Positive,71,1753
+Call of Duty®: Black Ops 6,339.0,Mixed,40,8661
+ANIMAL WELL,74.99,Overwhelmingly Positive,95,12455
+STONKS-9800: Stock Market Simulator,25.0,Overwhelmingly Positive,97,1224
+Log Riders,16.99,Mostly Positive,74,259
+Dragonkin: The Banished,74.99,Mixed,67,840
+HAM: The Game,26.49,Mostly Positive,78,41
+Yakuza Kiwami 3 & Dark Ties,296.5,Mixed,60,1474
+Forever Skies,88.99,Very Positive,80,4507
+Desktop Mate,0.0,Mixed,59,4850
+Grim Dawn,73.99,Overwhelmingly Positive,95,38602
+My Summer Car,27.99,Very Positive,93,35508
+Divinity: Original Sin 2 - Definitive Edition,90.99,Overwhelmingly Positive,95,81966
+Sam & Max: The Devil's Playhouse,59.99,Very Positive,98,355
+Horripilant,26.49,Very Positive,92,1058
+ARK: Bob's Tall Tales,148.0,Mixed,48,1290
+Thief Simulator 2,59.99,Very Positive,86,2314
+Elite Dangerous,59.99,Mostly Positive,76,52102
+Titan Quest II,101.99,Very Positive,84,6685
+Lies of P,249.9,Very Positive,93,25809
+Sea Power : Naval Combat in the Missile Age,134.99,Very Positive,89,3095
+The Rogue Prince of Persia,149.99,Very Positive,89,1975
+Lobotomy Corporation | Monster Management Simulation,47.49,Very Positive,93,12615
+Total War: ROME II - Emperor Edition,149.99,Very Positive,85,31357
+WRC 10 FIA World Rally Championship,109.99,Mostly Positive,74,741
+MX Bikes,101.99,Very Positive,94,23409
+Drive Beyond Horizons,45.0,Mostly Positive,76,6068
+Coal LLC,46.99,Very Positive,92,845
+Citizen Sleeper 2: Starward Vector,73.99,Very Positive,92,1973
+Hydroneer,46.99,Very Positive,86,18764
+Red Dead Redemption,249.5,Very Positive,91,9693
+Taxi Life: A City Driving Simulator,90.99,Mixed,64,1314
+DRAGON BALL XENOVERSE 2,77.5,Very Positive,89,18346
+Kingdom Rush Vengeance - Pirate Kings Campaign,16.99,Very Positive,85,385
+LORT,46.99,Mostly Positive,79,2003
+Megastore Simulator,44.49,Very Positive,90,407
+DARK SOULS™: REMASTERED,154.9,Very Positive,91,46444
+Shadow Gambit: The Cursed Crew,79.99,Very Positive,90,1891
+Aseprite,37.99,Overwhelmingly Positive,99,11308
+The Outer Worlds 2,299.0,Mostly Positive,75,5300
+DRAGON BALL GEKISHIN SQUADRA,0.0,Mixed,63,4731
+Tom Clancy’s Splinter Cell Blacklist,99.99,Mostly Positive,73,8215
+PowerWash Simulator,74.9,Overwhelmingly Positive,97,37615
+UBOAT,114.28,Very Positive,85,11010
+Project: Gorgon,73.99,Very Positive,86,3445
+DRAGON BALL FighterZ,349.9,Very Positive,91,25617
+Assetto Corsa EVO,130.99,Mixed,54,7839
+Walk of Life,59.99,Very Positive,92,256
+鬼谷八荒 Tale of Immortal,56.99,Mostly Positive,78,3659
+Rift of the NecroDancer,80.23,Very Positive,94,2662
+Tank Mechanic Simulator,69.99,Very Positive,89,3278
+Honkai Impact 3rd,0.0,Mostly Positive,74,4645
+CarX Street,108.99,Mostly Positive,70,8788
+OPERATOR,59.99,Very Positive,84,2892
+Hades,73.99,Overwhelmingly Positive,98,138509
+Super Bunny Man,44.99,Very Positive,89,1315
+Jump Space,57.99,Very Positive,88,6256
+Pharaoh™: A New Era,67.99,Mostly Positive,75,2371
+Space Engineers,44.0,Very Positive,89,66978
+Flotsam,47.49,Very Positive,83,1814
+Rayman® Legends,89.99,Very Positive,85,4027
+Green Hell,17.98,Very Positive,85,25051
+Stormworks: Build and Rescue,73.99,Very Positive,90,39633
+Injustice™ 2,229.99,Very Positive,85,6637
+DC Universe™ Online,0.0,Mostly Positive,79,12488
+GNOSIA,47.49,Very Positive,93,967
+Call to Arms - Gates of Hell: Finest Hour,88.99,Mostly Positive,73,643
+Megaquarium,73.99,Overwhelmingly Positive,95,2297
+Age of Empires IV: Dynasties of the East,74.0,Mixed,63,940
+Labyrinthine,32.99,Very Positive,85,7398
+The Séance of Blake Manor,59.99,Overwhelmingly Positive,95,2089
+Planet Coaster 2,134.99,Mostly Positive,71,7414
+Call of Duty®: Modern Warfare® 2 (2009),109.9,Very Positive,91,16561
+Roboquest,64.99,Overwhelmingly Positive,95,13263
+Neverwinter,0.0,Mostly Positive,74,18741
+Witchfire,107.99,Very Positive,91,9777
+ENDLESS™ Space 2,79.99,Very Positive,83,9325
+DEATH STRANDING DIRECTOR'S CUT,159.0,Very Positive,91,17974
+Moving Out 2,109.0,Mostly Positive,76,364
+Goat Simulator 3 - Multiverse of Nonsense,46.99,Mostly Positive,78,304
+KEEP GAMBLING,25.77,Mostly Positive,70,512
+GONE Fishing,29.99,Very Positive,92,1479
+Norland,59.99,Very Positive,82,2625
+Firestone – Idle Clicker Online RPG,0.0,Mostly Positive,71,2411
+Doki Doki Literature Club Plus!,48.99,Overwhelmingly Positive,97,10200
+The Precinct,88.99,Very Positive,88,3599
+Tiny Glade,46.99,Overwhelmingly Positive,97,12937
+Old School RuneScape,0.0,Very Positive,82,17420
+Call of Duty®: Modern Warfare®,329.9,Very Positive,81,8949
+Kingdom Rush Vengeance - Hammerhold Campaign,16.99,Mixed,59,444
+Kingdom Come: Deliverance,149.0,Very Positive,83,60739
+ROMEO IS A DEAD MAN,134.99,Very Positive,89,1574
+X4: Foundations,134.99,Mostly Positive,78,12762
+Assassin’s Creed® Rogue,59.99,Very Positive,85,7268
+Ys X: Proud Nordics,189.99,Mostly Positive,70,68
+Realm of the Mad God Exalt,0.0,Very Positive,80,32510
+SOULCALIBUR VI,242.5,Very Positive,83,5627
+RimWorld - Anomaly,73.99,Mostly Positive,79,1848
+Strange Horticulture,49.99,Overwhelmingly Positive,95,9364
+The Thaumaturge,101.99,Very Positive,83,1457
+The Witness,72.99,Very Positive,82,8624
+Songs of Syx,73.99,Overwhelmingly Positive,95,5337
+Cupiclaw,32.99,Mostly Positive,77,22
+METAL GEAR SOLID Δ: SNAKE EATER,349.9,Very Positive,84,7068
+Construction Simulator,99.99,Very Positive,80,3246
+LEGO® DC Super-Villains,179.99,Very Positive,91,2525
+Farthest Frontier,101.99,Very Positive,87,10079
+Surviving Mars: Relaunched,144.99,Mixed,50,1762
+METAL GEAR SOLID V: THE PHANTOM PAIN,99.0,Very Positive,91,41147
+IXION,101.99,Very Positive,81,7652
+Dream of Corpse Lady,32.99,Very Positive,92,1213
+Rise of Piracy,30.99,Very Positive,81,232
+Minecraft Dungeons,74.95,Very Positive,91,6503
+Library Of Ruina,57.99,Overwhelmingly Positive,96,12649
+Ale & Tale Tavern,36.99,Very Positive,88,3706
+Crisol: Theater of Idols,54.99,Very Positive,81,892
+Crosshair X,16.99,Very Positive,94,20497
+Banishers: Ghosts of New Eden,179.9,Very Positive,85,2713
+Last Epoch,99.99,Very Positive,80,58883
+Mahjong Soul,0.0,Very Positive,88,1961
+My Winter Car,46.99,Very Positive,94,5860
+Mars First Logistics,59.99,Overwhelmingly Positive,95,2156
+Dying Light 2 Stay Human: Reloaded Edition,249.0,Mostly Positive,78,67068
+Guild Wars 2® Heart of Thorns® and Path of Fire™ Expansions,150.67,Very Positive,80,298
+Cities: Skylines - Industries,56.99,Mostly Positive,73,752
+INSIDE,72.99,Overwhelmingly Positive,96,23367
+Whisper of the House,46.99,Overwhelmingly Positive,96,1834
+Pixel Gun 3D: PC Edition,0.0,Mixed,62,22172
+Gorilla Tag,59.99,Very Positive,93,42510
+Evil West,179.9,Mostly Positive,75,4533
+Shadows of Doubt,73.99,Very Positive,81,10493
+Mafia: The Old Country,289.9,Mostly Positive,70,8349
+Hitman: Absolution™,36.99,Very Positive,87,13274
+Sengoku Dynasty,88.99,Mostly Positive,76,2490
+Demonologist,59.99,Very Positive,84,10050
+Test Drive Unlimited Solar Crown,179.99,Mostly Negative,37,2588
+A Way Out,89.0,Very Positive,88,24119
+Waterpark Simulator,38.99,Overwhelmingly Positive,95,6189
+MLB Rivals,0.0,Mostly Positive,78,1268
+Cities: Skylines - Parklife,56.99,Very Positive,84,441
+Suicide Squad: Kill the Justice League,279.99,Mixed,62,7466
+R.I.P. - Reincarnation Insurance Program,41.99,Mostly Positive,75,1877
+Rain World: Downpour,46.99,Very Positive,94,1649
+DYNASTY WARRIORS: ORIGINS Visions of Four Heroes,174.0,Mixed,60,1014
+Counter-Strike,20.69,Overwhelmingly Positive,96,34357
+Cities: Skylines II - Bridges & Ports,75.99,Mixed,56,437
+Stay Out,0.0,Mixed,58,7753
+Automation - The Car Company Tycoon Game,88.99,Very Positive,93,11508
+Shop Titans,0.0,Mostly Positive,76,6180
+Voor De Kroon,88.99,Very Positive,88,461
+ARMORED CORE™ VI FIRES OF RUBICON™,257.9,Very Positive,93,39540
+RoboCop: Rogue City,139.99,Very Positive,86,13785
+KINGDOM HEARTS -HD 1.5+2.5 ReMIX-,219.9,Very Positive,84,6190
+Sani Yang's Laboratory,94.99,Overwhelmingly Positive,99,536
+People Playground,20.69,Overwhelmingly Positive,98,170892
+Little Nightmares III,182.9,Mixed,49,4602
+Conquest of Elysium 5,88.99,Very Positive,90,1507
+Six Days in Fallujah,107.99,Very Positive,83,9206
+MONSTER HUNTER RISE,169.0,Very Positive,86,33205
+Crossout,0.0,Mixed,68,21989
+Until Dawn™,299.99,Very Positive,81,1873
+Wandering Sword,73.99,Overwhelmingly Positive,95,2174
+DJMAX RESPECT V,98.99,Very Positive,87,4088
+Enlisted,0.0,Mostly Positive,77,17280
+Atelier Resleriana: The Red Alchemist & the White Guardian,299.0,Very Positive,89,615
+GUILTY GEAR -STRIVE-,173.99,Very Positive,92,31509
+BONELAB,107.99,Mostly Positive,79,14028
+Cities: Skylines - After Dark,56.99,Very Positive,85,676
+Asterigos: Curse of the Stars,119.0,Mostly Positive,78,1015
+Destiny 2: Renegades,159.99,Mixed,60,1136
+Lies of P: Overture,124.95,Very Positive,88,2537
+The Farmer Was Replaced,30.99,Overwhelmingly Positive,96,3368
+Goat Simulator 3 – Baadlands: Furry Road,46.99,Mixed,62,185
+Sins of a Solar Empire II,147.99,Very Positive,83,4756
+Cosmoteer: Starship Architect & Commander,54.99,Very Positive,94,7338
+GreedFall: The Dying World,119.95,Mixed,57,545
+RimWorld - Royalty,59.99,Very Positive,85,1553
+Humanica,46.99,Positive,95,44
+"Warhammer 40,000: Space Marine 2 - Chapter Voice Pack 1",17.9,Overwhelmingly Negative,15,605
+Is This Seat Taken?,34.99,Overwhelmingly Positive,97,4463
+Of Ash and Steel,88.99,Mixed,55,1222
+EVE Online,0.0,Mostly Positive,72,22493
+WRC Generations – The FIA WRC Official Game,75.49,Mixed,65,973
+Universe Sandbox,88.99,Overwhelmingly Positive,96,18432
+Windblown,73.99,Very Positive,93,4653
+"Roommates, Romance, and Ringing Hearts",38.49,Very Positive,96,229
+Crusader Kings III: Roads to Power,115.99,Very Positive,85,1204
+"Warhammer 40,000: Space Marine - Anniversary Edition",104.0,Very Positive,92,11637
+FINAL FANTASY VII REBIRTH,219.9,Very Positive,80,10907
+Cities: Skylines - Mass Transit,49.99,Very Positive,84,908
+Euro Truck Simulator 2 - Greece,39.49,Very Positive,89,1240
+Avowed,249.0,Mostly Positive,77,8891
+Vagrus - The Riven Realms,94.99,Very Positive,85,1496
+Persona 3 Reload,249.9,Overwhelmingly Positive,96,20139
+Parkitect - Taste of Adventure,38.49,Very Positive,85,71
+Ultimate Chicken Horse,44.99,Overwhelmingly Positive,96,14119
+Euro Truck Simulator 2 - West Balkans,56.99,Very Positive,85,1713
+Darkwood,29.99,Very Positive,94,9769
+Dark and Darker - Legendary Status,157.5,Mixed,44,268
+BURIED STARS,75.49,Very Positive,84,1919
+"Warhammer 40,000: Darktide - Arbites Class",44.95,Mixed,63,1162
+Morimens,0.0,Very Positive,89,1185
+Nuclear Nightmare,23.5,Very Positive,83,8377
+NINJA GAIDEN Σ2 [NINJA GAIDEN: Master Collection],199.0,Mostly Positive,79,1544
+Rocksmith® 2014 Edition REMASTERED LEARN & PLAY,49.99,Very Positive,85,10948
+Stick Fight: The Game,15.0,Very Positive,94,52293
+Elin,98.0,Overwhelmingly Positive,95,3376
+Dungeon of Erotic Master Reboot,46.99,Positive,100,21
+天月麻雀 (Amatsuki Mahjong),0.0,Mixed,51,959
+Songs of Conquest - Vanir,37.19,Mostly Positive,79,168
+Vampires: Bloodlord Rising,93.48,Mostly Positive,73,1129
+POOLS,32.99,Overwhelmingly Positive,95,3027
+Danganronpa: Trigger Happy Havoc,36.99,Overwhelmingly Positive,95,15875
+Unrailed 2: Back on Track,63.0,Very Positive,89,1522
+Far Cry 3 - Blood Dragon,44.99,Very Positive,85,10574
+Storebound,24.99,Mostly Positive,75,435
+Small Spaces,44.23,Very Positive,89,947
+Cities: Skylines - Sunset Harbor,56.99,Mixed,61,542
+Sam & Max Save the World,37.99,Very Positive,93,1547
+Golf It!,17.99,Very Positive,89,11867
+Lost Castle 2,54.99,Very Positive,91,861
+DiRT Rally 2.0,47.49,Very Positive,89,18235
+RimWorld - Ideology,59.99,Very Positive,83,2215
+Thalassa: Edge of the Abyss,71.99,Very Positive,86,267
+Stellaris: BioGenesis,94.99,Mixed,40,927
+CarX Drift Racing Online,46.99,Overwhelmingly Positive,95,39503
+Pacify,16.99,Very Positive,87,11045
+Pathologic 2,101.99,Very Positive,92,4503
+Assassin's Creed™: Director's Cut Edition,59.99,Mostly Positive,78,10365
+MIO: Memories in Orbit,79.9,Very Positive,85,1010
+X-Plane 12,162.0,Very Positive,86,2699
+A Dance of Fire and Ice,12.39,Overwhelmingly Positive,95,14489
+Viewfinder,73.99,Very Positive,92,5656
+Ratchet & Clank: Rift Apart,249.9,Very Positive,89,7011
+EARTH DEFENSE FORCE 6,229.9,Mostly Positive,76,3889
+Neighbors: Suburban Warfare,32.99,Mixed,66,1801
+House Party,74.99,Very Positive,87,6224
+Milling machine simulator,37.99,Very Positive,90,143
+GreedFall,119.9,Mostly Positive,76,10518
+American Truck Simulator - Louisiana,38.49,Mostly Positive,75,247
+Blasphemous 2,164.99,Very Positive,90,4895
+Detroit: Become Human,199.99,Very Positive,94,50159
+Hello Kitty Island Adventure,147.45,Very Positive,94,5498
+Another Crab's Treasure,89.99,Overwhelmingly Positive,95,9152
+Operation: Tango,77.5,Very Positive,91,2164
+Returnal™,249.9,Very Positive,81,4349
+1000xRESIST,59.99,Overwhelmingly Positive,96,4128
+Mortal Kombat 1,199.99,Mostly Positive,72,15974
+UNCHARTED™: Legacy of Thieves Collection,199.9,Very Positive,89,9182
+Age of Empires III: Definitive Edition,0.0,Very Positive,84,18142
+VTube Studio,0.0,Very Positive,92,3140
+Call of Duty®: Black Ops,219.9,Very Positive,90,14364
+A Little to the Left,42.99,Very Positive,92,9261
+Substance 3D Painter 2025,73.99,Mostly Positive,73,230
+Mall Simulator,39.49,Very Positive,89,937
+SOMA,88.99,Overwhelmingly Positive,95,23203
+He is Coming,39.99,Very Positive,87,2157
+Kerbal Space Program,119.99,Overwhelmingly Positive,95,74813
+Shredders,57.99,Very Positive,94,2781
+MARVEL SNAP,0.0,Mixed,67,19643
+Draw & Guess,5.99,Mostly Positive,75,331
+SpaceEngine,86.99,Overwhelmingly Positive,95,8456
+Cities: Skylines - Natural Disasters,56.99,Mostly Positive,78,926
+WolfQuest: Anniversary Edition,88.99,Overwhelmingly Positive,97,9424
+Rabbit and Steel,46.99,Overwhelmingly Positive,97,6645
+Five Nights at Freddy's: Security Breach,75.49,Very Positive,85,36629
+ROUNDS,17.99,Overwhelmingly Positive,96,24746
+NARUTO TO BORUTO: SHINOBI STRIKER,79.9,Very Positive,85,17535
+Police Simulator: Patrol Officers,88.99,Mostly Positive,76,9964
+Mika and The Witch's Mountain,80.34,Very Positive,86,574
+Sudden Strike 4,89.0,Mostly Positive,79,1595
+DON'T SCREAM TOGETHER,26.49,Mixed,53,1763
+Pieced Together,32.99,Positive,100,11
+For The King,37.99,Very Positive,88,11506
+Sniper Elite: Resistance,134.99,Mostly Positive,75,2128
+WonderKing,0.0,Mixed,44,282
+House Flipper,73.99,Very Positive,94,44887
+Cities: Skylines - Plazas & Promenades,56.99,Mixed,55,304
+Monster Train 2: Destiny of the Railforged,32.99,Very Positive,85,269
+Risk of Rain 2: Seekers of the Storm,28.99,Mixed,54,9670
+MISERY,39.99,Very Positive,82,5708
+Rain World: The Watcher,46.99,Mostly Positive,77,2452
+My Singing Monsters,0.0,Very Positive,94,30377
