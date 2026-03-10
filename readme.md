@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/f1e19f0e-a5fe-4b58-b1d3-61681b416331
 
 - 🌐 **Full Internationalization (i18n)** — The entire UI toggles between 🇧🇷 Portuguese and 🇺🇸 English via `locales/pt.json` and `locales/en.json`. Sentiment values from the CSV are mapped dynamically to display labels through a zero-hardcode architecture (`en_para_chave_json()`).
 - 🕷️ **Robust Web Scraper** — Collects ~1,000 games across 20 pages with anti-blocking headers, randomized delays, and a curated blacklist to filter out DLCs, bundles, season passes, and cosmetic packs — tested against real dataset entries.
-- 📈 **Advanced Scatter Plot** — Fixed-size markers colored by a red-to-green approval gradient (X = Price, Y = Popularity on a log scale, Color = Approval %). A linear regression trendline calculated with `np.log1p` / `np.expm1` remains mathematically correct on the logarithmic axis.
+- 📈 **Advanced Scatter Plot** — Fixed-size markers colored by a red-to-green approval gradient (X = Price, Y = Popularity, Color = Approval %). Features a linear regression trendline to identify market standards and clear correlations between game pricing and community reception.
 - 🏆 **Price Range Verdict** — Compares average community approval across four price tiers (R$1–30, R$30–80, R$80–150, R$150+) with an auto-generated data-driven insight and dynamic golden highlight on the winning range.
 - 💎 **Best Value Leaderboard** — Ranks the Top 10 paid games by a custom Cost-Benefit Score (`Approval% ÷ Price × 10`), surfacing hidden gems over expensive AAA titles.
 - 🎛️ **Dynamic Filters** — Sidebar controls for free-to-play exclusion, review type selection, and price range sliders, all reflected live across every chart and KPI.
